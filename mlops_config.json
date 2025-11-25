@@ -1,0 +1,31 @@
+{
+    "model_info": {
+        "name": "FastBinClassifier",
+        "version": "1.0.0",
+        "architecture": "MobileNetV2",
+        "num_classes": 881,
+        "input_size": [
+            128,
+            128,
+            3
+        ]
+    },
+    "performance": {
+        "Accuracy": 0.9967915247824441,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1": 0.0,
+        "Hamming": 0.0032084752175558077
+    },
+    "deployment": {
+        "device": "cpu",
+        "batch_size": 64,
+        "confidence_threshold": 0.5
+    },
+    "training": {
+        "epochs": 5,
+        "best_val_loss": 0.027690583890354312,
+        "optimizer": "Adam",
+        "learning_rate": 0.001
+    }
+}
